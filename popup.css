@@ -16,7 +16,7 @@ body {
 .container {
   display: flex;
   flex-direction: column;
-  height: 500px;
+  height: 600px;
 }
 
 /* Header & Tabs */
@@ -108,13 +108,13 @@ h2 {
 
 /* Form Styles */
 .form-group {
-  margin-bottom: 10px;
+  margin-bottom: 8px;
 }
 
 .form-row {
   display: flex;
   gap: 12px;
-  margin-bottom: 12px;
+  margin-bottom: 8px;
 }
 
 label {
@@ -147,13 +147,13 @@ textarea:focus {
 
 textarea {
   resize: vertical;
-  min-height: 50px;
+  min-height: 40px;
 }
 
 .form-actions {
   display: flex;
   gap: 8px;
-  margin-top: 12px;
+  margin-top: 8px;
 }
 
 /* Buttons */
@@ -196,7 +196,7 @@ textarea {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-bottom: 12px;
+  margin-bottom: 16px;
 }
 
 .list-header h2 {

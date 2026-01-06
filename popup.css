@@ -1,0 +1,361 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 14px;
+  color: #333;
+  background: #fff;
+  width: 380px;
+  overflow: hidden;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  height: 500px;
+}
+
+/* Header & Tabs */
+.header {
+  padding: 16px 16px 0;
+}
+
+h1 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #1a1a1a;
+}
+
+.tabs {
+  display: flex;
+  gap: 8px;
+  border-bottom: 2px solid #eee;
+  margin-bottom: 16px;
+}
+
+.tab-btn {
+  padding: 8px 16px;
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  color: #666;
+  margin-bottom: -2px;
+  transition: all 0.2s;
+}
+
+.tab-btn:hover {
+  color: #333;
+  background: #f5f5f5;
+}
+
+.tab-btn.active {
+  color: #4a90d9;
+  border-bottom-color: #4a90d9;
+}
+
+/* Tab Content */
+.tab-content {
+  display: none;
+  padding: 0 16px 16px;
+  overflow-y: auto;
+  flex: 1;
+}
+
+.tab-content.active {
+  display: block;
+}
+
+h2 {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #1a1a1a;
+}
+
+/* Summary Section */
+.summary {
+  background: #f8f9fa;
+  padding: 10px 12px;
+  border-radius: 6px;
+  margin-bottom: 16px;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4px 0;
+}
+
+.summary-label {
+  color: #555;
+  font-size: 12px;
+}
+
+.summary-value {
+  font-weight: 600;
+  color: #4a90d9;
+  font-size: 14px;
+}
+
+/* Form Styles */
+.form-group {
+  margin-bottom: 10px;
+}
+
+.form-row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+label {
+  display: block;
+  margin-bottom: 4px;
+  color: #555;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="date"],
+select,
+textarea {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+  font-family: inherit;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: #4a90d9;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 50px;
+}
+
+.form-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+/* Buttons */
+.btn-primary,
+.btn-secondary {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  font-family: inherit;
+}
+
+.btn-primary {
+  background: #4a90d9;
+  color: white;
+  flex: 1;
+}
+
+.btn-primary:hover {
+  background: #3a7bc8;
+}
+
+.btn-secondary {
+  background: #e0e0e0;
+  color: #333;
+}
+
+.btn-secondary:hover {
+  background: #d0d0d0;
+}
+
+/* Subscriptions List */
+.list-section {
+  margin-top: 16px;
+}
+
+.list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.list-header h2 {
+  margin-bottom: 0;
+}
+
+.list-header select {
+  font-size: 12px;
+  padding: 4px 8px;
+}
+
+#subscriptions-list,
+#upcoming-list {
+  list-style: none;
+}
+
+#subscriptions-list li,
+#upcoming-list li {
+  background: #f5f5f5;
+  border-radius: 6px;
+  padding: 10px;
+  margin-bottom: 6px;
+  border-left: 3px solid #ccc;
+}
+
+#subscriptions-list li:last-child,
+#upcoming-list li:last-child {
+  margin-bottom: 0;
+}
+
+/* Urgency Colors */
+.urgent-red {
+  border-left-color: #e53935 !important;
+  background: #ffebee !important;
+}
+
+.warning-yellow {
+  border-left-color: #fbc02d !important;
+  background: #fffde7 !important;
+}
+
+/* Subscription Item */
+.sub-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 6px;
+}
+
+.sub-name {
+  font-weight: 600;
+  font-size: 15px;
+  color: #1a1a1a;
+}
+
+.sub-actions {
+  display: flex;
+  gap: 4px;
+}
+
+.sub-actions button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px 8px;
+  font-size: 12px;
+  color: #666;
+  border-radius: 3px;
+}
+
+.sub-actions button:hover {
+  background: rgba(0, 0, 0, 0.05);
+  color: #333;
+}
+
+.sub-actions .delete-btn:hover {
+  color: #e53935;
+}
+
+.sub-details {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 13px;
+  color: #666;
+}
+
+.sub-cost {
+  font-weight: 600;
+  color: #333;
+}
+
+.sub-date {
+  font-size: 12px;
+}
+
+.sub-notes {
+  font-size: 12px;
+  color: #888;
+  font-style: italic;
+  margin-top: 4px;
+}
+
+/* Upcoming Bills */
+#upcoming-section {
+  margin-bottom: 16px;
+}
+
+#upcoming-list li {
+  padding: 8px 10px;
+}
+
+.upcoming-name {
+  font-weight: 600;
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.upcoming-details {
+  font-size: 12px;
+  color: #666;
+}
+
+/* Settings */
+.hint {
+  font-size: 12px;
+  color: #888;
+  margin-top: 8px;
+}
+
+.export-section {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid #eee;
+}
+
+.export-controls {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.export-controls select {
+  flex: 1;
+}
+
+.export-controls button {
+  flex: 0 0 auto;
+}
+
+#update-rates-btn {
+  width: 100%;
+  margin-top: 8px;
+}
+
+/* Empty State */
+.empty-state {
+  text-align: center;
+  padding: 24px;
+  color: #999;
+  font-style: italic;
+}

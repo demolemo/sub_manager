@@ -76,7 +76,7 @@ h1 {
 h2 {
   font-size: 14px;
   font-weight: 600;
-  margin-bottom: 12px;
+  margin: 0;
   color: #1a1a1a;
 }
 
@@ -304,6 +304,12 @@ textarea {
 /* Upcoming Bills */
 #upcoming-section {
   margin-bottom: 16px;
+}
+
+#upcoming-section h2,
+#tab-add h2,
+#tab-settings h2 {
+  margin-bottom: 12px;
 }
 
 #upcoming-list li {
